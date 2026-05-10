@@ -62,7 +62,7 @@ export default function Footer() {
           </p>
           {/* Colophon — the bookish touch */}
           <p className="font-body italic text-[0.62rem] text-cream/18">
-            Set in Cormorant Garamond &middot; Printed in Chicago
+            Concept build for JBAR Design Studio. Not a real business.
           </p>
         </div>
       </div>
